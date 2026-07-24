@@ -14,12 +14,11 @@ const LOOKS = [
 
 export function Lookbook() {
   return (
-    <section id="look" className="relative overflow-hidden bg-sand-50 py-20 sm:py-28">
-      <div className="wrap">
+    <section id="look" className="relative overflow-hidden bg-nude-50 py-20 sm:py-28">
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_bottom,rgba(232,201,186,0.45),transparent_55%)]" />
+      <div className="wrap relative">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.28em] text-rose-metal sm:text-[11px]">
-            The look
-          </p>
+          <p className="eyebrow">The look</p>
           <h2 className="section-title mt-3">Packaging that feels like the product</h2>
           <p className="body-copy mx-auto mt-4 max-w-lg">
             Nude tones. Soft light. Modern luxury — designed to sit beautifully on your shelf and in your bag.
@@ -34,7 +33,7 @@ export function Lookbook() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.45, delay: i * 0.05 }}
-              className={`relative aspect-[4/5] overflow-hidden rounded-2xl bg-sand-200/50 sm:rounded-3xl ${shot.span ?? ""}`}
+              className={`relative aspect-[4/5] overflow-hidden rounded-2xl bg-nude-200/60 ring-1 ring-nude-300/50 sm:rounded-3xl ${shot.span ?? ""}`}
             >
               <Image src={shot.src} alt={shot.alt} fill className="object-cover" sizes="(max-width: 768px) 50vw, 25vw" />
             </motion.div>

@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body className={`${display.variable} ${sans.variable} min-w-0 overflow-x-clip bg-sand-50 font-sans text-ink antialiased`}>
+      <body className={`${display.variable} ${sans.variable} min-w-0 overflow-x-clip bg-nude-50 font-sans text-nude-900 antialiased`}>
         {children}
       </body>
     </html>

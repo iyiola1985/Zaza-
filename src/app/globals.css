@@ -3,8 +3,11 @@
 @tailwind utilities;
 
 :root {
-  --background: #fbf8f4;
-  --foreground: #2a2420;
+  --background: #fdf9f5;
+  --foreground: #3d322c;
+  --nude-blush: #e8c9ba;
+  --nude-mid: #c4a088;
+  --nude-deep: #8b6554;
 }
 
 html {
@@ -23,8 +26,8 @@ body {
 }
 
 ::selection {
-  background: rgba(201, 180, 160, 0.45);
-  color: #2a2420;
+  background: rgba(196, 160, 136, 0.45);
+  color: #3d322c;
 }
 
 @layer components {
@@ -33,26 +36,34 @@ body {
   }
 
   .brand-mark {
-    @apply font-display text-2xl font-medium uppercase tracking-[0.28em] text-ink sm:text-3xl;
+    @apply font-display text-2xl font-medium uppercase tracking-[0.28em] text-nude-800 sm:text-3xl;
   }
 
   .section-title {
-    @apply font-display text-3xl font-medium leading-tight tracking-tight text-ink sm:text-4xl md:text-5xl;
+    @apply font-display text-3xl font-medium leading-tight tracking-tight text-nude-900 sm:text-4xl md:text-5xl;
   }
 
   .tagline {
-    @apply font-sans text-base font-normal italic tracking-wide text-ink-soft sm:text-lg;
+    @apply font-sans text-base font-normal italic tracking-wide text-nude-700 sm:text-lg;
   }
 
   .body-copy {
-    @apply font-sans text-base leading-relaxed text-ink-soft;
+    @apply font-sans text-base leading-relaxed text-nude-700;
+  }
+
+  .eyebrow {
+    @apply font-sans text-[10px] font-semibold uppercase tracking-[0.28em] text-nude-600 sm:text-[11px];
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center rounded-full bg-ink px-7 py-3.5 font-sans text-xs font-semibold uppercase tracking-[0.18em] text-sand-50 transition hover:bg-ink/90;
+    @apply inline-flex items-center justify-center rounded-full bg-nude-800 px-7 py-3.5 font-sans text-xs font-semibold uppercase tracking-[0.18em] text-nude-50 shadow-[0_10px_30px_rgba(92,71,56,0.18)] transition hover:bg-nude-900;
   }
 
   .btn-ghost {
-    @apply inline-flex items-center justify-center rounded-full border border-ink/20 bg-white/40 px-7 py-3.5 font-sans text-xs font-semibold uppercase tracking-[0.18em] text-ink backdrop-blur-sm transition hover:border-ink/40 hover:bg-white/70;
+    @apply inline-flex items-center justify-center rounded-full border border-nude-500/40 bg-nude-50/70 px-7 py-3.5 font-sans text-xs font-semibold uppercase tracking-[0.18em] text-nude-800 backdrop-blur-sm transition hover:border-nude-600 hover:bg-nude-100;
+  }
+
+  .shade-chip {
+    @apply h-10 w-10 rounded-full border border-white/50 shadow-sm sm:h-12 sm:w-12;
   }
 }

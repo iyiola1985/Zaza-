@@ -6,6 +6,7 @@ import { BRAND } from "@/lib/content";
 const LINKS = [
   { href: "#products", label: "Shop" },
   { href: "#ritual", label: "How it works" },
+  { href: "#shades", label: "Shades" },
   { href: "#look", label: "The look" },
   { href: "#contact", label: "Contact" },
 ];
@@ -14,18 +15,18 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b border-ink/5 bg-sand-50/80 backdrop-blur-md">
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-nude-300/50 bg-nude-50/85 backdrop-blur-md">
       <div className="wrap flex items-center justify-between gap-4 py-3.5 sm:py-4">
         <a href="#top" className="brand-mark text-lg tracking-[0.32em] sm:text-xl" onClick={() => setOpen(false)}>
           {BRAND.name}
         </a>
 
-        <nav className="hidden items-center gap-8 md:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary">
           {LINKS.map((l) => (
             <a
               key={l.href}
               href={l.href}
-              className="font-sans text-[11px] font-medium uppercase tracking-[0.2em] text-ink-soft transition hover:text-ink"
+              className="font-sans text-[11px] font-medium uppercase tracking-[0.2em] text-nude-700 transition hover:text-nude-900"
             >
               {l.label}
             </a>
@@ -38,7 +39,7 @@ export function Navbar() {
 
         <button
           type="button"
-          className="inline-flex rounded-full border border-ink/15 p-2 text-ink md:hidden"
+          className="inline-flex rounded-full border border-nude-400/50 bg-nude-100/80 p-2 text-nude-800 md:hidden"
           aria-expanded={open}
           aria-controls="mobile-nav"
           onClick={() => setOpen((v) => !v)}
@@ -55,13 +56,13 @@ export function Navbar() {
       </div>
 
       {open && (
-        <div id="mobile-nav" className="border-t border-ink/5 bg-sand-50 px-4 py-4 md:hidden">
+        <div id="mobile-nav" className="border-t border-nude-300/60 bg-nude-100 px-4 py-4 md:hidden">
           <div className="flex flex-col gap-1">
             {LINKS.map((l) => (
               <a
                 key={l.href}
                 href={l.href}
-                className="rounded-lg px-3 py-3 text-sm font-medium text-ink"
+                className="rounded-lg px-3 py-3 text-sm font-medium text-nude-800"
                 onClick={() => setOpen(false)}
               >
                 {l.label}

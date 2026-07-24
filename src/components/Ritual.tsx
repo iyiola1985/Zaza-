@@ -14,7 +14,7 @@ export function Ritual() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="relative aspect-[4/5] overflow-hidden rounded-[1.5rem] sm:rounded-[2rem]"
+            className="relative aspect-[4/5] overflow-hidden rounded-[1.5rem] ring-1 ring-nude-400/40 sm:rounded-[2rem]"
           >
             <Image
               src="/images/hero-box.png"
@@ -27,9 +27,7 @@ export function Ritual() {
         </div>
 
         <div className="min-w-0">
-          <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.28em] text-rose-metal sm:text-[11px]">
-            The ritual
-          </p>
+          <p className="eyebrow">The ritual</p>
           <h2 className="section-title mt-3">Three steps. Zero slips.</h2>
           <p className="body-copy mt-4 max-w-md">
             Built for fashion that moves with you — not against you. Quick to apply. Easy to trust.
@@ -45,9 +43,9 @@ export function Ritual() {
                 transition={{ duration: 0.4, delay: i * 0.07 }}
                 className="flex gap-4 sm:gap-5"
               >
-                <span className="font-display text-2xl font-medium text-nude-deep sm:text-3xl">{item.step}</span>
+                <span className="font-display text-2xl font-medium text-nude-600 sm:text-3xl">{item.step}</span>
                 <div>
-                  <h3 className="font-display text-xl font-medium text-ink sm:text-2xl">{item.title}</h3>
+                  <h3 className="font-display text-xl font-medium text-nude-900 sm:text-2xl">{item.title}</h3>
                   <p className="body-copy mt-1 text-sm sm:text-base">{item.detail}</p>
                 </div>
               </motion.li>
@@ -56,8 +54,8 @@ export function Ritual() {
 
           <div className="mt-12 grid gap-4 sm:grid-cols-3">
             {USE_CASES.map((use) => (
-              <div key={use.title} className="border-t border-ink/10 pt-4">
-                <h4 className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-ink">{use.title}</h4>
+              <div key={use.title} className="border-t border-nude-500/30 pt-4">
+                <h4 className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-nude-800">{use.title}</h4>
                 <p className="body-copy mt-2 text-sm">{use.detail}</p>
               </div>
             ))}
