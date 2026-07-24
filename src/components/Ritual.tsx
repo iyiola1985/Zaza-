@@ -15,7 +15,7 @@ export function Ritual() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="relative aspect-[4/5] overflow-hidden rounded-[1.5rem] ring-1 ring-nude-400/40 sm:rounded-[2rem]"
+            className="relative aspect-[4/5] overflow-hidden"
           >
             <Image
               src={asset("/images/hero-box.png")}

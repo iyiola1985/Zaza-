@@ -15,9 +15,13 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b border-nude-300/50 bg-nude-50/85 backdrop-blur-md">
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-nude-300/35 bg-nude-50/70 backdrop-blur-xl">
       <div className="wrap flex items-center justify-between gap-4 py-3.5 sm:py-4">
-        <a href="#top" className="brand-mark text-lg tracking-[0.32em] sm:text-xl" onClick={() => setOpen(false)}>
+        <a
+          href="#top"
+          className="brand-mark text-lg tracking-[0.36em] sm:text-xl"
+          onClick={() => setOpen(false)}
+        >
           {BRAND.name}
         </a>
 

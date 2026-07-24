@@ -29,12 +29,12 @@ export function Products() {
               transition={{ duration: 0.5, delay: i * 0.08 }}
               className="group min-w-0"
             >
-              <div className="relative aspect-[4/5] overflow-hidden rounded-[1.25rem] bg-nude-200/70 ring-1 ring-nude-300/60 sm:rounded-3xl">
+              <div className="relative aspect-[4/5] overflow-hidden bg-nude-200/50">
                 <Image
                   src={asset(product.image)}
                   alt={product.name}
                   fill
-                  className="object-cover transition duration-700 group-hover:scale-[1.04]"
+                  className="object-cover transition duration-[900ms] ease-out group-hover:scale-[1.03]"
                   sizes="(max-width: 768px) 100vw, 33vw"
                 />
               </div>

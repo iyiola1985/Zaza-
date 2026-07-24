@@ -56,11 +56,11 @@ body {
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center rounded-full bg-nude-800 px-8 py-3.5 font-sans text-[11px] font-semibold uppercase tracking-[0.22em] text-nude-50 shadow-[0_14px_40px_rgba(92,71,56,0.22)] transition duration-300 hover:bg-nude-900 hover:shadow-[0_18px_48px_rgba(92,71,56,0.28)];
+    @apply inline-flex items-center justify-center rounded-full bg-nude-800 px-9 py-3.5 font-sans text-[11px] font-semibold uppercase tracking-[0.24em] text-nude-50 shadow-[0_10px_36px_rgba(92,71,56,0.18)] transition duration-500 hover:bg-nude-900 hover:shadow-[0_14px_44px_rgba(92,71,56,0.24)];
   }
 
   .btn-ghost {
-    @apply inline-flex items-center justify-center rounded-full border border-nude-600/35 bg-nude-50/75 px-8 py-3.5 font-sans text-[11px] font-semibold uppercase tracking-[0.22em] text-nude-800 backdrop-blur-md transition duration-300 hover:border-nude-700 hover:bg-nude-100;
+    @apply inline-flex items-center justify-center rounded-full border border-nude-600/30 bg-transparent px-9 py-3.5 font-sans text-[11px] font-semibold uppercase tracking-[0.24em] text-nude-800 transition duration-500 hover:border-nude-700 hover:bg-nude-100/70;
   }
 
   .shade-chip {

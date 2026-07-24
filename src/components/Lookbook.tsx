@@ -26,7 +26,7 @@ export function Lookbook() {
           </p>
         </div>
 
-        <div className="mt-12 grid grid-cols-2 gap-2 sm:mt-16 sm:gap-3 md:grid-cols-4 md:gap-4">
+        <div className="mt-12 grid grid-cols-2 gap-1.5 sm:mt-16 sm:gap-2 md:grid-cols-4 md:gap-2.5">
           {LOOKS.map((shot, i) => (
             <motion.div
               key={shot.src}
@@ -34,9 +34,15 @@ export function Lookbook() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.45, delay: i * 0.05 }}
-              className={`relative aspect-[4/5] overflow-hidden rounded-2xl bg-nude-200/60 ring-1 ring-nude-300/50 sm:rounded-3xl ${shot.span ?? ""}`}
+              className={`relative aspect-[4/5] overflow-hidden bg-nude-200/40 ${shot.span ?? ""}`}
             >
-              <Image src={asset(shot.src)} alt={shot.alt} fill className="object-cover" sizes="(max-width: 768px) 50vw, 25vw" />
+              <Image
+                src={asset(shot.src)}
+                alt={shot.alt}
+                fill
+                className="object-cover transition duration-[900ms] ease-out hover:scale-[1.03]"
+                sizes="(max-width: 768px) 50vw, 25vw"
+              />
             </motion.div>
           ))}
         </div>
