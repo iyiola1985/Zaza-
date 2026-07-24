@@ -1,16 +1,22 @@
 /** @type {import('next').NextConfig} */
-const repoName = process.env.GITHUB_REPOSITORY?.split("/")[1];
-const isGhPages = process.env.GITHUB_ACTIONS === "true" && Boolean(repoName);
+const isGhPages = process.env.DEPLOY_TARGET === "gh-pages";
 
 const nextConfig = {
-  output: "export",
+  ...(isGhPages
+    ? {
+        output: "export",
+        trailingSlash: true,
+        basePath: "/zaza",
+        assetPrefix: "/zaza/",
+      }
+    : {}),
   images: {
-    unoptimized: true,
+    unoptimized: isGhPages,
+    formats: ["image/avif", "image/webp"],
   },
-  // Needed when the site is served from https://user.github.io/REPO/
-  basePath: isGhPages && repoName !== `${process.env.GITHUB_REPOSITORY_OWNER}.github.io` ? `/${repoName}` : "",
-  assetPrefix: isGhPages && repoName !== `${process.env.GITHUB_REPOSITORY_OWNER}.github.io` ? `/${repoName}/` : undefined,
-  trailingSlash: true,
+  env: {
+    NEXT_PUBLIC_BASE_PATH: isGhPages ? "/zaza" : "",
+  },
 };
 
 export default nextConfig;

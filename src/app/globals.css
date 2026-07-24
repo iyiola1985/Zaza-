@@ -40,11 +40,11 @@ body {
   }
 
   .section-title {
-    @apply font-display text-3xl font-medium leading-tight tracking-tight text-nude-900 sm:text-4xl md:text-5xl;
+    @apply font-display text-3xl font-medium leading-[1.1] tracking-[-0.01em] text-nude-900 sm:text-4xl md:text-5xl;
   }
 
   .tagline {
-    @apply font-sans text-base font-normal italic tracking-wide text-nude-700 sm:text-lg;
+    @apply font-sans text-base font-light italic tracking-[0.04em] text-nude-700 sm:text-lg;
   }
 
   .body-copy {
@@ -56,11 +56,11 @@ body {
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center rounded-full bg-nude-800 px-7 py-3.5 font-sans text-xs font-semibold uppercase tracking-[0.18em] text-nude-50 shadow-[0_10px_30px_rgba(92,71,56,0.18)] transition hover:bg-nude-900;
+    @apply inline-flex items-center justify-center rounded-full bg-nude-800 px-8 py-3.5 font-sans text-[11px] font-semibold uppercase tracking-[0.22em] text-nude-50 shadow-[0_14px_40px_rgba(92,71,56,0.22)] transition duration-300 hover:bg-nude-900 hover:shadow-[0_18px_48px_rgba(92,71,56,0.28)];
   }
 
   .btn-ghost {
-    @apply inline-flex items-center justify-center rounded-full border border-nude-500/40 bg-nude-50/70 px-7 py-3.5 font-sans text-xs font-semibold uppercase tracking-[0.18em] text-nude-800 backdrop-blur-sm transition hover:border-nude-600 hover:bg-nude-100;
+    @apply inline-flex items-center justify-center rounded-full border border-nude-600/35 bg-nude-50/75 px-8 py-3.5 font-sans text-[11px] font-semibold uppercase tracking-[0.22em] text-nude-800 backdrop-blur-md transition duration-300 hover:border-nude-700 hover:bg-nude-100;
   }
 
   .shade-chip {

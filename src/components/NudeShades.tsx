@@ -20,10 +20,10 @@ export function NudeShades() {
 
       <div className="wrap relative">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="eyebrow text-nude-800/80">The palette</p>
+          <p className="eyebrow text-nude-800/80">Modern luxury</p>
           <h2 className="section-title mt-3 text-nude-900">Nude in every shade</h2>
           <p className="body-copy mx-auto mt-4 max-w-lg text-nude-800/90">
-            From porcelain soft to espresso deep — ZAZA lives in the nude family. Soft. Warm. Always skin-kind.
+            From porcelain soft to espresso deep — a quiet spectrum of skin-kind luxury.
           </p>
         </div>
 

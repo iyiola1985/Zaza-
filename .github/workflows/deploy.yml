@@ -30,12 +30,11 @@ jobs:
       - name: Install
         run: npm ci
 
-      - name: Build static site
+      - name: Build static site for GitHub Pages
         run: npm run build
         env:
-          GITHUB_ACTIONS: true
-          GITHUB_REPOSITORY: ${{ github.repository }}
-          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+          DEPLOY_TARGET: gh-pages
+          NEXT_PUBLIC_BASE_PATH: /zaza
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

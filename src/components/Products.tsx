@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { PRODUCTS } from "@/lib/content";
+import { asset } from "@/lib/asset";
 
 export function Products() {
   return (
@@ -30,7 +31,7 @@ export function Products() {
             >
               <div className="relative aspect-[4/5] overflow-hidden rounded-[1.25rem] bg-nude-200/70 ring-1 ring-nude-300/60 sm:rounded-3xl">
                 <Image
-                  src={product.image}
+                  src={asset(product.image)}
                   alt={product.name}
                   fill
                   className="object-cover transition duration-700 group-hover:scale-[1.04]"

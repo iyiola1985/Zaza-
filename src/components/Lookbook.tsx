@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
+import { asset } from "@/lib/asset";
 
 const LOOKS = [
   { src: "/images/unboxing.png", alt: "ZAZA gift unboxing with rose-gold accents", span: "md:col-span-2" },
@@ -35,7 +36,7 @@ export function Lookbook() {
               transition={{ duration: 0.45, delay: i * 0.05 }}
               className={`relative aspect-[4/5] overflow-hidden rounded-2xl bg-nude-200/60 ring-1 ring-nude-300/50 sm:rounded-3xl ${shot.span ?? ""}`}
             >
-              <Image src={shot.src} alt={shot.alt} fill className="object-cover" sizes="(max-width: 768px) 50vw, 25vw" />
+              <Image src={asset(shot.src)} alt={shot.alt} fill className="object-cover" sizes="(max-width: 768px) 50vw, 25vw" />
             </motion.div>
           ))}
         </div>

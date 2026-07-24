@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { STEPS, USE_CASES } from "@/lib/content";
+import { asset } from "@/lib/asset";
 
 export function Ritual() {
   return (
@@ -17,7 +18,7 @@ export function Ritual() {
             className="relative aspect-[4/5] overflow-hidden rounded-[1.5rem] ring-1 ring-nude-400/40 sm:rounded-[2rem]"
           >
             <Image
-              src="/images/hero-box.png"
+              src={asset("/images/hero-box.png")}
               alt="ZAZA body adhesive packaging"
               fill
               className="object-cover"

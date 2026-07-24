@@ -3,12 +3,13 @@
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { BRAND } from "@/lib/content";
+import { asset } from "@/lib/asset";
 
 export function ContactCTA() {
   return (
     <section id="contact" className="relative overflow-hidden py-20 sm:py-28">
       <div className="absolute inset-0">
-        <Image src="/images/products-silk.png" alt="" fill className="object-cover" sizes="100vw" />
+        <Image src={asset("/images/products-silk.png")} alt="" fill className="object-cover" sizes="100vw" />
         <div className="absolute inset-0 bg-nude-dusk" />
         <div className="absolute inset-0 bg-nude-900/45" />
       </div>
